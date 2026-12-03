@@ -231,6 +231,8 @@ it('trims whitespace from titles', () => {
 
 Duplication in tests is acceptable when it makes each test independently understandable.
 
+Cases that differ only in their input and expected result are one behavior: write them as one table-driven test (a loop over a list of cases, or the framework's `each`), not a copied block per case.
+
 ### Prefer Real Implementations Over Mocks
 
 Use the simplest test double that gets the job done. The more your tests use real code, the more confidence they provide.
